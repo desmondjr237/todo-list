@@ -1,0 +1,117 @@
+* {
+     box-sizing: border-box;
+}
+ body {
+     font-family: Arial, sans-serif;
+     padding: 20px;
+     background-color: rgb(186, 225, 225);
+     display: flex;
+     flex-direction: column;
+ }
+ .container{
+ height:80vh;
+ width:300px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color: antiquewhite;
+ justify-content: flex-start;
+ margin: 0 auto;
+ border-radius:5px;
+
+ 
+ }
+ #add-btn{
+     background-color: rgb(232, 232, 172);
+     width: 7rem;
+     border: 1px solid black;
+     margin-left: 0 auto;
+     margin-top: 1rem;
+     margin-bottom: 0;
+     cursor: pointer;
+
+ }
+ #form{
+     display: flex;
+     flex-direction: column;
+     margin-top:10px;
+     gap: 15px;
+ }
+ #add-btn:active{
+     background-color: orange;
+ }
+  #add-task{
+     background-color: rgb(232, 232, 172);
+     width: 7rem;
+     border: 1px solid black;
+     margin: 0 auto;
+     margin-top: 1rem;
+     margin-bottom: 0;
+     cursor: pointer;
+ }
+  #add-task:active{
+     background-color: orange;
+ }
+ #formpage{
+     display: flex;
+     flex-direction: column;
+     gap: 1rem;
+ }
+ [hidden] {
+  display: none !important;
+}
+#cancel{
+     margin-left: 15rem;
+     margin-top:10px;
+     cursor: pointer;
+}
+.btn1{
+    background-color: orange;
+   font-size: 15px;
+   border: 1px solid orange;
+   border-radius:3px;
+   cursor: pointer;
+}
+.btn2{
+    background-color: orange;
+    width:52px;
+   font-size: 15px;
+   border: 1px solid orange;
+   border-radius:3px;
+   cursor: pointer;
+   margin-left:10px;
+}
+.taskarea {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+ 
+}
+
+.taskwrapper {
+  gap: 2px;
+  text-align: start;
+  width: 
+  100%;
+}
+.btn1:active{
+    background-color: rgb(234, 198, 18);
+    transition: 0.1s ;
+}
+.btn2:active{
+    background-color: rgb(234, 198, 18);
+    transition: 0.1s ;
+}
+#updatebtn{
+     background-color: rgb(232, 232, 172);
+     width: 7rem;
+     border: 1px solid black;
+     margin: 0 auto;
+     margin-top: 1rem;
+     margin-bottom: 0;
+     cursor: pointer;
+}
+#updatebtn:active{
+ background-color: rgb(234, 198, 18);
+    transition: 0.1s ;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>todo-lists</title>
+</head>
+<body>
+  <div class="container">
+    <button type="button" id="add-btn">ADD TASK</button>
+    <button type="button" id="cancel" hidden>
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="taskarea">
+    </div>
+    <form id="form" hidden>
+      <label>TITLE</label>
+      <input type="text" id="text" />
+      <label>DATE</label>
+      <input type="date" id="dateInput" />
+      <label>DESCRIPTION</label>
+      <textarea id="textarea"></textarea>
+      <button type="button" id="updatebtn" hidden>UPDATE-TASK</button>
+      <button type="button" id="add-task">Add Task</button>
+
+    </form>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
